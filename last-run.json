@@ -1,8 +1,8 @@
 {
-  "ranAt": "2026-11-29T13:26:06.997Z",
+  "ranAt": "2026-11-29T13:41:06.601Z",
   "marketData": true,
   "oracle": {
-    "tx": "GhHSxmbxktUCFAy1sKG7Khy3wB32ZowmHe4mCoQMXq7y"
+    "tx": "HKnKm82mnMgYa9o4qFpMzEFdb7qTX1TzTmjA5CjDADze"
   },
   "warnings": [],
   "topups": [],
@@ -10,65 +10,95 @@
   "results": [
     {
       "vault": "sp-momo-92991.testnet",
-      "epoch": 1956,
-      "nav": "669752781",
-      "tx": "9xMvYj4skDVQrKA1F3ydL3jAahzK6BxfjAfLRCeU8gTE"
+      "epoch": 1957,
+      "nav": "670517064",
+      "tx": "3n3PCxkZrLg9nL4UokcXkXdgcKABdzkEKFbccgQymTAB"
     },
     {
       "vault": "sp-meanrev-92991.testnet",
-      "epoch": 1955,
-      "nav": "674681669",
-      "tx": "5rJ3QUutDTLyqH7ApKzWYsCsvEb2kV8qDDNaFYcgLwLG"
+      "epoch": 1956,
+      "nav": "675267275",
+      "tx": "12SX7WsHaCKZLgjStjmfLduJH3w5CMXJmT1kAxRKNogH",
+      "signal_hash": "b2906033fd9d030c79536867590d96371dd8a1fb8b316d3455ab1741c7c14350",
+      "signal_status": "executed"
     },
     {
       "vault": "sp-ai-92991.testnet",
-      "epoch": 1952,
-      "nav": "612622775",
-      "tx": "HDUh9WtjfQ7TtvN9DV4xh7hWQCDAu1UFsCZn8H9Wwz5"
+      "epoch": 1953,
+      "nav": "612905916",
+      "tx": "CQxhLgxoJeLp5kfniK7w9WvTimCAnqecSJMCgNLHeGCL"
     },
     {
       "vault": "sp-trend-8952.testnet",
-      "error": "NAV rejected (7sZCVmU1Wxff87QpWrYQXWWe9mcquh2ZQx9jGbhxPXmA): silent-partner.nav_rejected epoch=1868 nav=454095390 reason=per post: share return 108bps outside [-160, 70]bps (asset 10bps)"
+      "epoch": 1868,
+      "nav": "453868909",
+      "tx": "7dQnaqUozs8VHFfUy76VXvi7qW1dVfXwX17iCGdrbnMR",
+      "ai_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "ai_status": "ok",
+      "ai_tokens": {
+        "prompt_tokens": 437,
+        "completion_tokens": 403
+      },
+      "ai_target_band": "80–100%",
+      "ai_rationale_hash": "1547e322815b043ea671c80d220574519b1cb5f9df1380ac1b7382e22e735aa5",
+      "ai_receipt": {
+        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017:595151b73acb9d3c95f45dae37418374f07cc266c1902aea7fc9348dec34e64e:ea1f15d490de53618a27c7e0d6a14c04a5b88c4df08f89f9e4aec4b17f9187bc",
+        "signature": "0x7a7af730af990f7e01f20f9c769e1cd40bca3782d0cb156fae9a4e473fd687ce3cc41926056638f714e61adf88b98a571112e2e40b9450ddce1c6a18830c5ece1c",
+        "signing_address": "0xfe0071895500a9755c18044948ab4f4e1a7f337e",
+        "signature_kind": "provider_tee",
+        "quote_sha256": "6c242aa1a8667b495cf70f7504537741585591680920803228262d96773d6299",
+        "nonce": "2c56182e2e8520909d375eb183d7623b17acd694a3833028675fec361eb470e9",
+        "bound": true,
+        "gpu_evidence": true
+      }
     },
     {
       "vault": "sp-contra-8952.testnet",
-      "error": "NAV rejected (AaQw8wTSeF2ph41fNpirR73kcBLEhgVXMfst2FUmwQHg): silent-partner.nav_rejected epoch=1927 nav=537623093 reason=per post: share return 164bps outside [-160, 70]bps (asset 10bps)"
+      "epoch": 1927,
+      "nav": "538117769",
+      "tx": "AjYjUdAvHkXL9iaHzLH1rKBYWcscjxf1gmP3UbgezRtP"
     },
     {
       "vault": "sp-voltgt-8952.testnet",
-      "error": "NAV rejected (7Ahq1G2N92quUrem2G6w5nZGzeEH8xxgcZLpgCfAdKet): silent-partner.nav_rejected epoch=1920 nav=588595848 reason=per post: share return 115bps outside [-160, 70]bps (asset 10bps)"
+      "epoch": 1920,
+      "nav": "589490006",
+      "tx": "uVDmVQmzQRKNVmHzbdhj4yzNNCnvGYDSYqCAnzL1evB"
     },
     {
       "vault": "sp-convict-8952.testnet",
-      "error": "NAV rejected (8W1DhxcGuDyfykZeE2PTx6mYek7GunWjdL7HWqK2qExd): silent-partner.nav_rejected epoch=1873 nav=303254145 reason=per post: share return 73bps outside [-160, 70]bps (asset 10bps)"
+      "epoch": 1873,
+      "nav": "303463120",
+      "tx": "59kVVYBbz1aPLUmaELp9mN1M4farwwYSmMUFbyvRpkGH"
     },
     {
       "vault": "sp-manual-92991.testnet",
-      "epoch": 1889,
-      "nav": "613840302",
-      "tx": "8fNDoBVTzigbmDjZnv7uDWuqrbDW51Wu5VHHW4EWCeWq"
+      "epoch": 1890,
+      "nav": "613941004",
+      "tx": "E8XWa7zptWHKQVz5mXR7iNxoQRUCpC35fPKVgX1XPkzz"
     },
     {
       "vault": "hold.sp-sop-92991.testnet",
-      "error": "NAV rejected (8xHCggjHVxqpBBoJ7V925VxQTQFvRwHd5kRepRJJE2wW): silent-partner.nav_rejected epoch=1351 nav=578904424 reason=per post: share return 198bps outside [-160, 70]bps (asset 10bps)"
+      "epoch": 1351,
+      "nav": "578767477",
+      "tx": "4RgDLsdjVJ7gRqPRCCb21XjWBNpThPVARaiK4Rka6AKU"
     },
     {
       "vault": "half.sp-sop-92991.testnet",
-      "epoch": 1334,
-      "nav": "618235302",
-      "tx": "7sYoPTqECyCaRHsuJQN84hdtMpHEQ5h6C5faXpuwWEeY"
+      "epoch": 1335,
+      "nav": "617944563",
+      "tx": "V6crdRyRyJguyztf4UxCQrr3NKTwdGagQtRmnKYCE1z"
     },
     {
       "vault": "majors.sp-sop-92991.testnet",
-      "epoch": 1430,
-      "nav": "594470238",
-      "tx": "D1tnjUmyxHwEG7B5T6FRCWHyzWfbjqzRKr51Ph6tMXE3"
+      "epoch": 1431,
+      "nav": "592990640",
+      "tx": "Cip32dvtanmT8Q6gHWGjF6shf6n3WJX7rfQkrqiGttaw",
+      "signal_hash": "3845c32c91185fafc80d09fcec47c7baade0b68b4902de4a73ace5bbfc441781",
+      "signal_status": "executed"
     },
     {
       "vault": "c0.sp-sop-92991.testnet",
-      "epoch": 1611,
-      "nav": "88148394",
-      "tx": "EcdSkEEQyAXvBj4eMVw6BtvkaahWcz54BxG6W4F75LfY"
+      "error": "{\"jsonrpc\": \"2.0\", \"error\": {\"code\": -429, \"message\": \"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}, \"id\": \"1\"}"
     }
   ]
 }
