@@ -1,0 +1,17 @@
+[package]
+name = "state-cleanup"
+version = "0.1.0"
+edition = "2021"
+description = "Wind-down helper: removes the given storage keys so the account fits NEAR's delete-account size limit"
+
+[lib]
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = "z"
+lto = true
+panic = "abort"
+codegen-units = 1
+strip = true
+
+[workspace]

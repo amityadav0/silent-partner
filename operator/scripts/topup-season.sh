@@ -8,7 +8,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 TARGET_DAYS=${TARGET_DAYS:-15}
-RPC=${RPC:-https://rpc.testnet.near.org}
+RPC=${RPC:-https://rpc.testnet.fastnear.com}
 [ $# -ge 1 ] || { echo "usage: $0 <funder> [funder...]  (testnet account names, .testnet optional)"; exit 1; }
 
 # Accounts and daily spend, as season.ts budgets them, except the operator: it
