@@ -4,7 +4,7 @@
 //
 //   status                 vault state, NAV breakdown (private), log head
 //   shield                 shield the vault's public base balance into its confidential account
-//   signal <to> <bps>      sign a market signal with LEADER_SIGNAL_KEY and execute it (from = base asset)
+//   signal <to> <bps> [from]  sign a market signal with LEADER_SIGNAL_KEY and execute it (from defaults to the base asset)
 //   epoch                  compute NAV, post it, then pay open claims
 //   pay                    pay open claims only
 //
@@ -66,12 +66,14 @@ switch (cmd) {
     break;
   }
   case "signal": {
-    const [to, bps] = args;
+    const [to, bps, fromArg] = args;
     const key = process.env.LEADER_SIGNAL_KEY;
-    if (!to || !bps || !key) throw new Error("usage: signal <to-asset-id> <bps>; needs LEADER_SIGNAL_KEY");
+    if (!to || !bps || !key) throw new Error("usage: signal <to-asset-id> <bps> [from-asset-id]; needs LEADER_SIGNAL_KEY");
     const cfg = await chain.getConfig();
-    const s = signSignal({ v: 1, vault: env.contractId, from: cfg.base_asset_id, to, size_bps: Number(bps), type: "market", nonce: randomBytes(8).toString("hex"), created_ms: Date.now() }, KeyPair.fromString(key as `ed25519:${string}`));
-    await confirm(`execute ${bps} bps of NAV: ${cfg.base_asset_id} → ${to}, then record_signal`);
+    const from = fromArg ?? cfg.base_asset_id;
+    if (!cfg.allowed_assets.includes(from) || !cfg.allowed_assets.includes(to) || from === to) throw new Error("from and to must be different allowed assets");
+    const s = signSignal({ v: 1, vault: env.contractId, from, to, size_bps: Number(bps), type: "market", nonce: randomBytes(8).toString("hex"), created_ms: Date.now() }, KeyPair.fromString(key as `ed25519:${string}`));
+    await confirm(`execute ${bps} bps of NAV: ${from} → ${to}, then record_signal`);
     console.log(J(await op.submitSignal(s)));
     break;
   }
@@ -87,5 +89,5 @@ switch (cmd) {
     break;
   }
   default:
-    console.log("commands: status | shield | signal <to> <bps> | epoch | pay");
+    console.log("commands: status | shield | signal <to> <bps> [from] | epoch | pay");
 }
