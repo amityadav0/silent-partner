@@ -1,8 +1,8 @@
 {
-  "ranAt": "2026-11-30T02:10:13.489Z",
+  "ranAt": "2026-11-30T02:25:20.156Z",
   "marketData": true,
   "oracle": {
-    "tx": "DyKva6qRb33Tf8Mt486PPxNhSFSkhDpRprMvTJqWzbsx"
+    "tx": "7kpgv4zu4GRPxuPajEdo1NiUUxkPQtoLbqPCAW5cef3D"
   },
   "warnings": [],
   "topups": [],
@@ -10,75 +10,129 @@
   "results": [
     {
       "vault": "sp-momo-92991.testnet",
-      "epoch": 2009,
-      "nav": "664445214",
-      "tx": "Ct6WXa4JYh6VLc9CcA2qaEGNbsAatSsZXugwiNzcRZ5U"
+      "epoch": 2010,
+      "nav": "664414092",
+      "tx": "J87LFoQoX8xcUrQpVaBaeJQfSkvbb1Wcf59dLJcKcrTy"
     },
     {
       "vault": "sp-meanrev-92991.testnet",
-      "epoch": 2008,
-      "nav": "671268306",
-      "tx": "7iS1aBD5vXzGNTbb83662rU2T7jgnsgCNk8o2v9hRJNZ"
+      "epoch": 2009,
+      "nav": "671393925",
+      "tx": "8zGCh3wb5m4pXaxbAcFTHtjUxpyeXu5PkywtTLAjTg9r"
     },
     {
       "vault": "sp-ai-92991.testnet",
-      "epoch": 2005,
-      "nav": "605480904",
-      "tx": "6JBcxMnA4SYckkZRVinfzWQmbeXcZdBrSvy6BU6K4X3W"
+      "epoch": 2006,
+      "nav": "605614335",
+      "tx": "GpeCBngNYREwUvK4XmppggqXG9o38QjE4R6TZkggi9y",
+      "ai_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "ai_status": "ok",
+      "ai_tokens": {
+        "prompt_tokens": 413,
+        "completion_tokens": 314
+      },
+      "ai_target_band": "20–40%",
+      "ai_rationale_hash": "dc4ba96400e2946297f588f9f55fbc063ffb0bf55273c61aea1b64ffe30ccde8",
+      "ai_receipt": {
+        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017:de8657b3078d01497aeda4e16c00ef5ffffce13045c9fbb2dad4c2a203c28ecd:84d8d7d8d59b68d61b9159ef227d69c85fab1ce8283bb2cfca9cd537f2c50fb4",
+        "signature": "0xe9f26c18264bad89199f0a3da4f3535d894dbb9098ca56d073c699f1fd0534fb25241413941681c8d0827e070af0e62a9edbeeeb2778179d37de803d5e8a9c821c",
+        "signing_address": "0xfe0071895500a9755c18044948ab4f4e1a7f337e",
+        "signature_kind": "provider_tee",
+        "quote_sha256": "a6b29d0b9a1c0b7e340f228b9860210a11256d6cc20aa6fa070147a95ece65e8",
+        "nonce": "49958368e8ea1dabc33099c0fc113217ebb33e9446f59b070e205d6789c24cf2",
+        "bound": true,
+        "gpu_evidence": true
+      }
     },
     {
       "vault": "sp-trend-8952.testnet",
-      "epoch": 1920,
-      "nav": "447716184",
-      "tx": "4pTxW2XxkdW9W9PVxGwa33D8vCVcahsuK4GAgbAymFxx"
+      "epoch": 1921,
+      "nav": "447829286",
+      "tx": "Cg7LcMTM5D91d7kBUE59yzX79pPtbMPnzba7PfMo1GKT",
+      "ai_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "ai_status": "ok",
+      "ai_tokens": {
+        "prompt_tokens": 439,
+        "completion_tokens": 499
+      },
+      "ai_target_band": "0–20%",
+      "ai_rationale_hash": "b2f955c45f0ad306e69de3365e1fe53a14039a14df8551ce0d2f08e38d3ef1b1",
+      "ai_receipt": {
+        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017:3ab7419d6502290b31f4884f7a67ffe80d9ef07a8276440f209099f6487281f3:962a8bcf7d6c6efd51862f795ffe57de9a52ee74d6c5f8d49f9eb93aad83fcf1",
+        "signature": "0x9e7246dce81b5cbafe856b0f8027d501cfb099c266976b19612b4a454dfa7c2e3283719d93c9d14def11240e08c2c914a5da1ff62dde5b40f8bb0b6231ed5fee1c",
+        "signing_address": "0xfe0071895500a9755c18044948ab4f4e1a7f337e",
+        "signature_kind": "provider_tee",
+        "quote_sha256": "a6b29d0b9a1c0b7e340f228b9860210a11256d6cc20aa6fa070147a95ece65e8",
+        "nonce": "49958368e8ea1dabc33099c0fc113217ebb33e9446f59b070e205d6789c24cf2",
+        "bound": true,
+        "gpu_evidence": true
+      }
     },
     {
       "vault": "sp-contra-8952.testnet",
-      "epoch": 1979,
-      "nav": "535453762",
-      "tx": "8tsRyfxFdVwQGcqY8qZophCvBDiLcbZB6NxfHrFmYcKf"
+      "epoch": 1980,
+      "nav": "536096248",
+      "tx": "Br6uecbsXX93mPmp9QJJaUE7aYByS8vUHcyiyxBLKpvz"
     },
     {
       "vault": "sp-voltgt-8952.testnet",
-      "epoch": 1972,
-      "nav": "585065736",
-      "tx": "5MrJc6EVgoHCokQUwYBLrYDp1uhNngDnVizwY7WMgouw"
+      "epoch": 1973,
+      "nav": "585287816",
+      "tx": "G3DsiiVEAxPEnZPx5UhhJApJYUX9SCYQUK9PAB77VFEF",
+      "ai_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "ai_status": "ok",
+      "ai_tokens": {
+        "prompt_tokens": 434,
+        "completion_tokens": 407
+      },
+      "ai_target_band": "40–60%",
+      "ai_rationale_hash": "97f0c43c594f7d18f7ebf8bf666c4e043f5c0977ddc02de4707c3ef2dcb63e01",
+      "ai_receipt": {
+        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017:c8406c1b94c5181dde0984c59ee00aec4e0b44b016b8253b1730ee381920c3a9:f10a2cbc80b53d922fc0f9e5cf35b5911ad2bfc8fd1a08f31e222b8a927b5e10",
+        "signature": "0xeca68e4751215531576ee193039f74c9010cafcbba220cb144a04130e83d1e352105359b24cad0fc6646aae28f0621c6e95b18e1cc0ab6b32f35cca0e7d28c841c",
+        "signing_address": "0xfe0071895500a9755c18044948ab4f4e1a7f337e",
+        "signature_kind": "provider_tee",
+        "quote_sha256": "a6b29d0b9a1c0b7e340f228b9860210a11256d6cc20aa6fa070147a95ece65e8",
+        "nonce": "49958368e8ea1dabc33099c0fc113217ebb33e9446f59b070e205d6789c24cf2",
+        "bound": true,
+        "gpu_evidence": true
+      }
     },
     {
       "vault": "sp-convict-8952.testnet",
-      "epoch": 1925,
-      "nav": "299508159",
-      "tx": "HXNUMKa2yqJAY7oSVADLXN5S8YBvnSHNX2WJJKAgscBh"
+      "epoch": 1926,
+      "nav": "299918312",
+      "tx": "AZHuEXXZExdwCQWtQe5MCTgCzW6t2uVLrjYQ5hHNM6SU"
     },
     {
       "vault": "sp-manual-92991.testnet",
-      "epoch": 1942,
-      "nav": "612577829",
-      "tx": "9eyhojUw7wy9yNuZd8Mukq43GTrniG7Wt8FrYmTrMNJe"
+      "epoch": 1943,
+      "nav": "612995740",
+      "tx": "4sFJYvYUrP6nb37JVYSsiEha1G6zk9BnbJvFYVqigRC1"
     },
     {
       "vault": "hold.sp-sop-92991.testnet",
-      "epoch": 1403,
-      "nav": "573904821",
-      "tx": "FZcEZvviN44gaz1AW57FDm5VFJ69FF2q7gQooSvtJgjC"
+      "epoch": 1404,
+      "nav": "574903139",
+      "tx": "7FFe4mRMB5odA5jwWoZANDrPPMtSBcYyX3R8Gm8TetRh"
     },
     {
       "vault": "half.sp-sop-92991.testnet",
-      "epoch": 1384,
-      "nav": "615733763",
-      "tx": "9PaYbvGzxUoHnzy6A5VDsek8GJh9ordhRk8sQJ8uyYGU"
+      "epoch": 1385,
+      "nav": "616169398",
+      "tx": "AhD1d9KNkCms3PcL6y4483cGV3hZV3HgQGoZJd289Jz3"
     },
     {
       "vault": "majors.sp-sop-92991.testnet",
-      "epoch": 1482,
-      "nav": "581345062",
-      "tx": "Cx5TDqfPbgDWgsYjomcL6ZphFCgm3iE2Mi1LE7sxchTU"
+      "epoch": 1483,
+      "nav": "581665114",
+      "tx": "A8u1XQzoJ2KNcGSuRn26a9nQ2JiWHXbD65UfAhhLkqS7"
     },
     {
       "vault": "c0.sp-sop-92991.testnet",
-      "epoch": 1663,
-      "nav": "87153882",
-      "tx": "APMQ4H3kkeHgebMvVG3GERLSZk8HKKz9XoUd83NGeVps"
+      "epoch": 1664,
+      "nav": "87137697",
+      "tx": "FCcH4s61T5ReTcYNjhiZr5wHtEW8XVKPxrKweuozghLc"
     }
   ]
 }
