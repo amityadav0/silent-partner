@@ -1,60 +1,140 @@
 {
-  "ranAt": "2026-12-02T20:57:37.614Z",
-  "marketData": false,
-  "oracle": null,
+  "ranAt": "2026-12-02T21:13:13.060Z",
+  "marketData": true,
+  "oracle": {
+    "tx": "7stKwfrCZnRNr4sknVLJxowyX3Smb3Wn38URKQYTRbYX"
+  },
   "warnings": [],
   "topups": [],
   "community": [],
   "results": [
     {
       "vault": "sp-momo-92991.testnet",
-      "error": "NAV rejected (7G8BMqdrup78ptHTJ9zBa8Ly5saJnUsxfUp4TXuT6QFm): silent-partner.nav_rejected epoch=2255 nav=659518966 reason=no fresh oracle price"
+      "epoch": 2255,
+      "nav": "659518966",
+      "tx": "71igoqoZS3jUR62fgHYQWnnQANiBYGNF29e62Hd4t35P"
     },
     {
       "vault": "sp-meanrev-92991.testnet",
-      "error": "NAV rejected (nc1qSdAzjR53j6cu4TC7gFS79CFEENHwpkYjWu7Tuqd): silent-partner.nav_rejected epoch=2255 nav=718253129 reason=no fresh oracle price"
+      "epoch": 2255,
+      "nav": "699563301",
+      "tx": "GKmRZyu5YoNmMGKAdXPL2LSnFCfwW2LAPXyUGX5fTwuY"
     },
     {
       "vault": "sp-ai-92991.testnet",
-      "error": "NAV rejected (AbqLJxSUbM6UhvGhjtPE5o5NpTB76EEVi4eD1XEisjS6): silent-partner.nav_rejected epoch=2252 nav=622477583 reason=no fresh oracle price"
+      "epoch": 2252,
+      "nav": "615264457",
+      "tx": "6yvhhMgMnaXt4jtMJeEgUNHFX3LrbmwdRi1t1JrgUMJc"
     },
     {
       "vault": "sp-trend-8952.testnet",
-      "error": "NAV rejected (GAt3pEDWAtwcHiyuWGEmMGYzykJ82buXVmBc6cftVfN5): silent-partner.nav_rejected epoch=2166 nav=466633107 reason=no fresh oracle price"
+      "epoch": 2166,
+      "nav": "454747338",
+      "tx": "34LTutbSMUXoSicfRmrVBPU9GaMFuHyEzju5DtH9QvDj"
     },
     {
       "vault": "sp-contra-8952.testnet",
-      "error": "NAV rejected (AMPBBT2cf9GM6Cc8DcigfALXwJxvXxzTWKqiungWUtGW): silent-partner.nav_rejected epoch=2225 nav=597497125 reason=no fresh oracle price"
+      "epoch": 2225,
+      "nav": "582723760",
+      "tx": "2LQaSVca9v59RdWa7swZRKJDDRMEYSAwmonouSrsPh2F",
+      "ai_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "ai_status": "ok",
+      "ai_tokens": {
+        "prompt_tokens": 421,
+        "completion_tokens": 976
+      },
+      "ai_target_band": "60–80%",
+      "ai_rationale_hash": "24e2a803af4304f4cb9055c5a16d53e8a99c9d88dab69a8d22fd18552074e89f",
+      "ai_receipt": {
+        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017:8b49174ec3521bdacc347e040cea13b7fddbf69f03cbe41723dbd0441c63483a:27ac6e0e41bb7461e68ccb976e07aa4ed0a626399ba89f4b833f83402f5d01df",
+        "signature": "0x6138f3cef939c119e4f618bfafc7fe83338fd65f1fae4fafdeaab4bbb066dd52791ed2b6290b6d218af0226e0636f51194982812f8042abb52c3364ed68c062f1b",
+        "signing_address": "0xfe0071895500a9755c18044948ab4f4e1a7f337e",
+        "signature_kind": "provider_tee",
+        "quote_sha256": "f49815095f41163828845094da5d3bb521fef824974fe85c13e8ef303f7a0107",
+        "nonce": "845a8e785657c1877ba6d5559d0af46e120dd9aba6d289f175adc535d7baff94",
+        "bound": true,
+        "gpu_evidence": true
+      }
     },
     {
       "vault": "sp-voltgt-8952.testnet",
-      "error": "NAV rejected (G6JayFir9uJV9xYMxEHPKhYsM5VNmbQy34gXdnS9KSE4): silent-partner.nav_rejected epoch=2219 nav=620152275 reason=no fresh oracle price"
+      "epoch": 2219,
+      "nav": "613392323",
+      "tx": "2h6ryeNiWvGWgdwe62aVUbX8fxrEtninbpKTEUmKaDZ6",
+      "ai_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "ai_status": "ok",
+      "ai_tokens": {
+        "prompt_tokens": 432,
+        "completion_tokens": 422
+      },
+      "ai_target_band": "40–60%",
+      "ai_rationale_hash": "b6d3b37ef844385bc4c345d11ca0a862562570682ed801872061ad1caca92bb5",
+      "ai_receipt": {
+        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017:90d642894473014d363badf6fd823127bb5d12d56eb4c50fb556900ef991034b:ae74f959b4fa2e7da7c82f33da37d7f88c7357d01c59ed9c384e09410dda7819",
+        "signature": "0x25dca67e1754b7ff8c176b1b9ed36020ebb835decf336be920bb28ac1c0e293576bd4e80ada8f072d374c04c7333628d413604e110ce49f2b3e1d23ff849422b1c",
+        "signing_address": "0xfe0071895500a9755c18044948ab4f4e1a7f337e",
+        "signature_kind": "provider_tee",
+        "quote_sha256": "f49815095f41163828845094da5d3bb521fef824974fe85c13e8ef303f7a0107",
+        "nonce": "845a8e785657c1877ba6d5559d0af46e120dd9aba6d289f175adc535d7baff94",
+        "bound": true,
+        "gpu_evidence": true
+      }
     },
     {
       "vault": "sp-convict-8952.testnet",
-      "error": "NAV rejected (5ws982M8QVzGjx5H13xsf46KAoGLLWursK7gyVArwYke): silent-partner.nav_rejected epoch=2171 nav=318180448 reason=no fresh oracle price"
+      "epoch": 2171,
+      "nav": "314154126",
+      "tx": "DSYjkpai9PuiXPwReLsnA9RawvynL2GXrSh3CktdeTcv",
+      "signal_hash": "686e9316ce307c386569fb438c67f3bda461bbf1c749acfff8a55236f4aabbc0",
+      "signal_status": "executed",
+      "ai_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "ai_status": "ok",
+      "ai_tokens": {
+        "prompt_tokens": 419,
+        "completion_tokens": 661
+      },
+      "ai_target_band": "80–100%",
+      "ai_rationale_hash": "bbc7a75a39ce7a58aeffc5665473c11a38a9979050b392c53d00a550f961bc6d",
+      "ai_receipt": {
+        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017:f56b4d9b19f9566801bbe99fa95887716cc931a265dcbf4a39e31b5543f83f56:5fd3ea9e46e43d69cb8bc1490538e0518115e27e54e727d5bbc064e7864686f2",
+        "signature": "0x3459976bcccb9959fa54e8a9629bbbc4ab2d74059ff45365d0c1a3b84f34a7c42c36e64a328b2728b60a3653e5b7d9d36ca701f6d87264737297d5d607de3a431c",
+        "signing_address": "0xfe0071895500a9755c18044948ab4f4e1a7f337e",
+        "signature_kind": "provider_tee",
+        "quote_sha256": "f49815095f41163828845094da5d3bb521fef824974fe85c13e8ef303f7a0107",
+        "nonce": "845a8e785657c1877ba6d5559d0af46e120dd9aba6d289f175adc535d7baff94",
+        "bound": true,
+        "gpu_evidence": true
+      }
     },
     {
       "vault": "sp-manual-92991.testnet",
-      "error": "NAV rejected (HWbyi8mNhyDKBpnabmDizmJxnJoXya2iZt1Eq8GiXibP): silent-partner.nav_rejected epoch=2186 nav=636926161 reason=no fresh oracle price"
+      "epoch": 2186,
+      "nav": "632365340",
+      "tx": "36eKDQXT21Ui6ndLQYoAZ1uMjKVu8aGfc7iJUwckGgbE"
     },
     {
       "vault": "hold.sp-sop-92991.testnet",
-      "error": "NAV rejected (FivqKMK9Cf4Ka1HQdwAM6FP24ywWPhyB9Ti6bWZMET6z): silent-partner.nav_rejected epoch=1640 nav=662313753 reason=no fresh oracle price"
+      "epoch": 1640,
+      "nav": "645787649",
+      "tx": "RURLTnDbfegvfStX81Ts1ujVbeisUaLEQNGLM64upr2"
     },
     {
       "vault": "half.sp-sop-92991.testnet",
-      "error": "NAV rejected (93W7vcTCZEtm1ScfYuqAHMuSxCNSgD4evGnBTJTTwdoF): silent-partner.nav_rejected epoch=1602 nav=662779996 reason=no fresh oracle price"
+      "epoch": 1602,
+      "nav": "654215680",
+      "tx": "4fDjx4yYodXiZfDdHsf3NuVaha8654bzxceKxbLDu6gH"
     },
     {
       "vault": "majors.sp-sop-92991.testnet",
-      "epoch": 1727,
+      "epoch": 1728,
       "nav": "570132510",
-      "tx": "JDcMNqBTnhn2ZLPauGWy3KYpfU5cUHPi2AixujoZeJC"
+      "tx": "XQbwFKVdPS7eGzXFqjauCEBTnYqX7ZMNduSdL9GuqQg"
     },
     {
       "vault": "c0.sp-sop-92991.testnet",
-      "error": "NAV rejected (2Cfw5HKcJRhAMNhaTWCXbvyJGfkp4msU4ER5WhUetwdZ): silent-partner.nav_rejected epoch=1902 nav=89380350 reason=no fresh oracle price"
+      "epoch": 1902,
+      "nav": "88384403",
+      "tx": "AFDMjYZjKXdQYx38yFAZpYJKhbscprxnEpETAwtpd8Ed"
     }
   ]
 }
