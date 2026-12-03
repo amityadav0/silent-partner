@@ -1,14 +1,6 @@
 {
   "sp-momo-92991.testnet": [
     {
-      "ranAt": "2026-11-26T15:06:55.844Z",
-      "epoch": 1704,
-      "signal_hash": "0b029cccc9c5c221821c852da9149ef3f0c117c72d9004028de762d0837159d0",
-      "signal_status": "executed",
-      "ai_target_band": null,
-      "ai_rationale_hash": null
-    },
-    {
       "ranAt": "2026-11-26T19:12:35.728Z",
       "epoch": 1721,
       "signal_hash": "dcf72d50e48896730c9f1ebe1a86c77b9969851f9ad0e00486b96e200f2658fc",
@@ -156,6 +148,14 @@
       "ranAt": "2026-12-02T23:13:24.028Z",
       "epoch": 2263,
       "signal_hash": "160a395e9ac424ff5d439a56b414955af00bd51308d984f07ed7aa892c55f9cf",
+      "signal_status": "executed",
+      "ai_target_band": null,
+      "ai_rationale_hash": null
+    },
+    {
+      "ranAt": "2026-12-03T02:49:32.743Z",
+      "epoch": 2278,
+      "signal_hash": "a8b038d8c77b4760ad4037c1cc571eed148bdeafe609a72101b1cea38c8e8350",
       "signal_status": "executed",
       "ai_target_band": null,
       "ai_rationale_hash": null
@@ -1478,25 +1478,6 @@
   ],
   "sp-trend-8952.testnet": [
     {
-      "ranAt": "2026-11-26T10:33:33.366Z",
-      "epoch": 1599,
-      "signal_hash": "3ee2131197ef27d1f97d9ec85f6d42ecf60758538c622e9e595c74021877e48c",
-      "signal_status": "executed",
-      "ai_target_band": "80–100%",
-      "ai_rationale_hash": "e9e3b3fe54ea02b8a98628d5d108ca7cbfed8feba427f696e2eae3617afcaad8",
-      "ai_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "ai_receipt": {
-        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017:d2ec85d93552a951fd5c9f49cf3529a38eae94b234ca14ee9da7524defda0c43:931881d00213670281a99baa720f6822a96e2993ad7f4924c26043a8b57aeedb",
-        "signature": "0x3cc6952e175f660033cc4467dca0ca1c4e7e5b8f349c43c2aff88df59f8c122c329385faf32d98fc335a469d7f8e942bd4cba16398cadf2b6cd184bcd72f1fac1b",
-        "signing_address": "0xfe0071895500a9755c18044948ab4f4e1a7f337e",
-        "signature_kind": "provider_tee",
-        "quote_sha256": "83b5af6e747b773f67a29061a582aae73b58aa6f981b0222efe3ecc8f57b688b",
-        "nonce": "ef6123cd5281e90c39ac473f9967e34e707d26edd8994269e10fac3329c3418c",
-        "bound": true,
-        "gpu_evidence": true
-      }
-    },
-    {
       "ranAt": "2026-11-26T15:37:14.646Z",
       "epoch": 1620,
       "signal_hash": "41198b24e6b776c42951679f3de7879ce52e92edbed778a7731f6f3b896129ff",
@@ -1856,28 +1837,28 @@
         "bound": true,
         "gpu_evidence": true
       }
-    }
-  ],
-  "sp-ai-92991.testnet": [
+    },
     {
-      "ranAt": "2026-11-22T02:10:30.220Z",
-      "epoch": 1259,
-      "signal_hash": "5b537c6e9d5ef9c1657abe3d3ff52b6c841979350b4bf5d719e0d1c637183ddf",
+      "ranAt": "2026-12-03T02:49:32.743Z",
+      "epoch": 2189,
+      "signal_hash": "58cb462cda8d9991bd637810ac1e06cdd65855195d0bdb816195e65d6b71b9ac",
       "signal_status": "executed",
-      "ai_target_band": "60–80%",
-      "ai_rationale_hash": "94e2f84da819e87588574def9abf79578d3224c1771f038f3c52f6dee0c922ba",
+      "ai_target_band": "40–60%",
+      "ai_rationale_hash": "3198ffe5fe88f98f12871748079cd0edcbe9f006977ee93dff8cdd9bbc245781",
       "ai_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "ai_receipt": {
-        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017:7212721136df132e6880aa176266fe3e5d6cbde06ff86809fe70a91c63db6d54:a5dead0d2b10ee7afcd2959ec9baa0b14fdc74375f994b8f21b60903f6c5ba7e",
-        "signature": "0x5e10fc64d49dd2b0e910476fbc140583a79978dbd1d3c653b32650b361cc1fab2299bfc65c18fe476e52fae4f837a9328bebc80563c3691eab23dae271af9a3d1b",
+        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017:f74abf8e808adabf5268a14ef7e7c59ffc3588ca1a9fe631c111fc652c1f1d81:f2a5ec4d9f64e12204521cd67b5b87f360e250329a4c2da54beaaccaab616119",
+        "signature": "0x721ba44a4bca8b9f542585f13a3a61b5e4e9b7a5d6586654a86a0a42ba74f36c243e4884bef2e885c0865363f86e7cdfeb48056d2a059af4d93cca0b3cd11ac71b",
         "signing_address": "0xfe0071895500a9755c18044948ab4f4e1a7f337e",
         "signature_kind": "provider_tee",
-        "quote_sha256": "b2a0c8469d1a823ee00b9402e5fb6c6d112f96becb20e6747c63068f02dfa6ac",
-        "nonce": "24e91909f22db71a78bd13bcc35d1092db165b0dfbaa34b54052ee962c63dbb1",
+        "quote_sha256": "de05836eb432a9256426b725a299f19f595885f4ae5bf31bd6162fdf24315545",
+        "nonce": "2a829020a1012dc751689ce08b6637cc11c9eb163b6b93cb31b30d547654b7a6",
         "bound": true,
         "gpu_evidence": true
       }
-    },
+    }
+  ],
+  "sp-ai-92991.testnet": [
     {
       "ranAt": "2026-11-22T11:23:11.946Z",
       "epoch": 1297,
@@ -2238,28 +2219,28 @@
         "bound": true,
         "gpu_evidence": true
       }
-    }
-  ],
-  "c0.sp-sop-92991.testnet": [
+    },
     {
-      "ranAt": "2026-11-23T03:57:22.335Z",
-      "epoch": 1069,
-      "signal_hash": "2802d8d28cd15105e9a2105f4f3bc1e50e68387dd69ffbe828a117cd427b6562",
+      "ranAt": "2026-12-03T02:49:32.743Z",
+      "epoch": 2275,
+      "signal_hash": "d026dfe402f33d5bb4e25da7bb0cc28b208e1f0a3039b4ebff701e44e3dd7fac",
       "signal_status": "executed",
-      "ai_target_band": "60–80%",
-      "ai_rationale_hash": "6b3fca236e396f8c58a6fe0cd157139b4a436fd3365201f50b16df9c56915e61",
+      "ai_target_band": "0–20%",
+      "ai_rationale_hash": "1f375f167e16cc57cd18acd2d6db9f8f13cce17eb550ba89aab7bc8dff96bdfe",
       "ai_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "ai_receipt": {
-        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017:d648275e22684dcdc528e5d5b0e373c48f4bcafbf92cc6e6beed0c97a68a73f9:6de83b30dfd86b1cdcca33a2700e8e2fd2c8e060acef655ea501964214457a3d",
-        "signature": "0xd4d1edc41f5917450a3d914d52198f5574f322871a5ee7f5e2e575873eb9d2853f99620a2c6bc325d4fb2ec254067931652f1f20a19dab699ef3d3cf34bb6d291c",
+        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017:0626d22a487124e92578e47e291d0a9136ec90fb20114eef418f48e5d7effcdb:87079770786c57e3f3d7b2bf193e39d904930458adf9d843a8276964c1d897af",
+        "signature": "0x527b09b67b55f52025b1014c8b6f02044acd9584e00b235fae90a23d4644f91e01027ec21277559b85ef857e62615090fcce485a1edfc92636b09e5997e3b2611c",
         "signing_address": "0xfe0071895500a9755c18044948ab4f4e1a7f337e",
         "signature_kind": "provider_tee",
-        "quote_sha256": "64b95be34131b1f08872d06f6fb86baa0345a65e25e8a2be8fa9fcf45754474e",
-        "nonce": "46e6dd84f92e53215e9a11ed2dd26ddd26b78bcc1dca0a7c6cf289294ce6e79b",
+        "quote_sha256": "de05836eb432a9256426b725a299f19f595885f4ae5bf31bd6162fdf24315545",
+        "nonce": "2a829020a1012dc751689ce08b6637cc11c9eb163b6b93cb31b30d547654b7a6",
         "bound": true,
         "gpu_evidence": true
       }
-    },
+    }
+  ],
+  "c0.sp-sop-92991.testnet": [
     {
       "ranAt": "2026-11-23T10:15:51.460Z",
       "epoch": 1095,
@@ -2617,6 +2598,25 @@
         "signature_kind": "provider_tee",
         "quote_sha256": "b7fcaf8c7bd4c484e6af0da8ba5e99a2b1b74cacfb85f0a2ee4c72f0195d1aa7",
         "nonce": "d3a99b399b821cc890690c8641a7f2dcc9def91faa84cb37c9930ad6bc1cc071",
+        "bound": true,
+        "gpu_evidence": true
+      }
+    },
+    {
+      "ranAt": "2026-12-03T02:49:32.743Z",
+      "epoch": 1925,
+      "signal_hash": "f97c04f7e1c219b1a048352593e4fbebd63b5a21916617d82dc1654c43ce8f70",
+      "signal_status": "executed",
+      "ai_target_band": "20–40%",
+      "ai_rationale_hash": "54acb6bc6a5a628f6c9ef890f48de05e1111a7678cdfd85b2056d039cd49d825",
+      "ai_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "ai_receipt": {
+        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017:0ab6ca7edfa7eff3dc44d07fae61246c07901cdb5e2fa3ee1be2b895ffd779ad:5626d51070bee62df970634dd1205a49fc35213619ec33944b38f494145c15a1",
+        "signature": "0xc29ddf656e483232021c86906aace03f5f0c2da645557057f4875591823064fc7901552a29057f68bc231a207557486d68728440e69bf6227de03708350172481c",
+        "signing_address": "0xfe0071895500a9755c18044948ab4f4e1a7f337e",
+        "signature_kind": "provider_tee",
+        "quote_sha256": "de05836eb432a9256426b725a299f19f595885f4ae5bf31bd6162fdf24315545",
+        "nonce": "2a829020a1012dc751689ce08b6637cc11c9eb163b6b93cb31b30d547654b7a6",
         "bound": true,
         "gpu_evidence": true
       }
