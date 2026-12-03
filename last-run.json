@@ -1,27 +1,27 @@
 {
-  "ranAt": "2026-12-03T14:12:35.035Z",
+  "ranAt": "2026-12-03T14:28:11.459Z",
   "marketData": true,
   "oracle": {
-    "tx": "GEkdP4ccgV9LhukdeU5svHAxLTe4qZ2Y5mE4ndWJpeC4"
+    "tx": "iNnoHKLb5T9YB2Xo8S5hf77kznPmZRdSKHupvsZe1oT"
   },
   "warnings": [
     {
       "warning": "low balance: top up from the spare testnet accounts",
       "account": "sp-sop-92991.testnet",
       "free_near": 3.34,
-      "days_left": 9.6
+      "days_left": 9.5
     },
     {
       "warning": "low balance: top up from the spare testnet accounts",
       "account": "sp-momo-92991.testnet",
-      "free_near": 2.72,
+      "free_near": 2.71,
       "days_left": 9.4
     },
     {
       "warning": "low balance: top up from the spare testnet accounts",
       "account": "sp-meanrev-92991.testnet",
       "free_near": 2.68,
-      "days_left": 9.3
+      "days_left": 9.2
     },
     {
       "warning": "low balance: top up from the spare testnet accounts",
@@ -31,8 +31,20 @@
     },
     {
       "warning": "low balance: top up from the spare testnet accounts",
+      "account": "sp-trend-8952.testnet",
+      "free_near": 2.71,
+      "days_left": 9.4
+    },
+    {
+      "warning": "low balance: top up from the spare testnet accounts",
+      "account": "sp-contra-8952.testnet",
+      "free_near": 2.75,
+      "days_left": 9.5
+    },
+    {
+      "warning": "low balance: top up from the spare testnet accounts",
       "account": "sp-voltgt-8952.testnet",
-      "free_near": 2.78,
+      "free_near": 2.77,
       "days_left": 9.6
     },
     {
@@ -53,61 +65,83 @@
   "results": [
     {
       "vault": "sp-momo-92991.testnet",
-      "epoch": 2325,
-      "nav": "677151418",
-      "tx": "5GhmyTWSxw6U16z8R2WqquMkZHycyhx5TaxGe34eeHrF"
+      "epoch": 2326,
+      "nav": "683337965",
+      "tx": "9a6xWvVwCWzVo4mR27nTbgK2nbtd7vm8qWM1NQ5Nj1jx"
     },
     {
       "vault": "sp-meanrev-92991.testnet",
-      "epoch": 2325,
+      "epoch": 2326,
       "nav": "683487494",
-      "tx": "A18sgm8QbadRZMKusqLzvSPUaSdyoMws9Ytm8s5qDSuH"
+      "tx": "DxtwWqQmumWSagNLXnnb45e5q8ce6wchqMJUv34cHx5f"
     },
     {
       "vault": "sp-ai-92991.testnet",
-      "epoch": 2322,
-      "nav": "611776067",
-      "tx": "FDa8zDTqm4KE4taLP8ySDoaf9aWjwjwkUf6R1DXmvfam"
+      "epoch": 2323,
+      "nav": "613962181",
+      "tx": "A9hv8kfu5iCg1QX5ZcXf4qbmwJPKYhgtZAxEGk69q5nm"
     },
     {
       "vault": "sp-trend-8952.testnet",
-      "error": "NAV rejected (CBwCFCGCHyai8qSJPmHuZeuZDC3ZqHVFXekbD2HfCVHn): silent-partner.nav_rejected epoch=2236 nav=440024172 reason=per post: share return 131bps outside [-160, 113]bps (asset 29bps)"
+      "error": "NAV rejected (926wbDKk1PK91ccQJien1UTxuL91RcuQSjRpLRK4kiFo): silent-partner.nav_rejected epoch=2236 nav=443513052 reason=per post: share return 211bps outside [-160, 201]bps (asset 117bps)"
     },
     {
       "vault": "sp-contra-8952.testnet",
-      "error": "NAV rejected (BHe8J9DHwiJotvyB1UESHza3UnRMbHvRbGTGA46PyFKa): silent-partner.nav_rejected epoch=2295 nav=600321635 reason=per post: share return 146bps outside [-160, 89]bps (asset 29bps)"
+      "error": "NAV rejected (51yJW8rXHZEes35hab6UR2gXn9pBnVLTdXBShjbBtuCN): silent-partner.nav_rejected epoch=2295 nav=606000230 reason=per post: share return 242bps outside [-160, 177]bps (asset 117bps)"
     },
     {
       "vault": "sp-voltgt-8952.testnet",
-      "epoch": 2289,
-      "nav": "606963584",
-      "tx": "CF5CqgN9zacEpKGoAJmhY5fpZAHTBgmcenXtTp5KcrWi"
+      "epoch": 2290,
+      "nav": "608609789",
+      "tx": "AZvBbyEKyD9u1Ps5hX4AnAw37wd8D5MRhse9nBp22jHY",
+      "ai_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "ai_status": "ok",
+      "ai_tokens": {
+        "prompt_tokens": 430,
+        "completion_tokens": 526
+      },
+      "ai_target_band": "20–40%",
+      "ai_rationale_hash": "8ee6ff21bff9f8aa23b8877437d590bb3dd49c8ac93272cd6c23c426217847e9",
+      "ai_receipt": {
+        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017:b5c09ae92c3a40a26528602e45e74c5a01a2c8aa3caed222ed1d70cb4fd2512e:abbd1646f5b4f43351291824f9a9be1f87a8d1fb5a2883176479402f86080952",
+        "signature": "0x1abb87c59be3efdea5559a85c4ba7469f0721e6b55a3748ac8d358eeb6a32b06539640bf8b07b613660b39db09cfbe666961cd225a041779f4dfc5572e3c462a1c",
+        "signing_address": "0xfe0071895500a9755c18044948ab4f4e1a7f337e",
+        "signature_kind": "provider_tee",
+        "quote_sha256": "f5ac6a1c6bcb30215c761993b86986c645db62b7ba7794ca26ad8d39c57c4ffb",
+        "nonce": "0ceaab0ea9d1479295238510c3d73347df162093f36be3164b360f23670acee4",
+        "bound": true,
+        "gpu_evidence": true
+      }
     },
     {
       "vault": "sp-convict-8952.testnet",
-      "error": "NAV rejected (2MeBYyY6RHMPQsyPX84ZwmMghUvyQCVwGw86PCNrCuNM): silent-partner.nav_rejected epoch=2241 nav=312188343 reason=per post: share return 121bps outside [-160, 89]bps (asset 29bps)"
+      "error": "NAV rejected (Emm2VrVGCrXSCjeEdv84jLVbiNbPZDnScBC7a27wqQBN): silent-partner.nav_rejected epoch=2241 nav=314461482 reason=per post: share return 194bps outside [-160, 177]bps (asset 117bps)"
     },
     {
       "vault": "sp-manual-92991.testnet",
-      "error": "{\"jsonrpc\": \"2.0\", \"error\": {\"code\": -429, \"message\": \"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}, \"id\": \"1\"}"
+      "epoch": 2252,
+      "nav": "635982046",
+      "tx": "F4MhRZ1ntthPgy7wKXcaekeS33jrAm1vKBSpTdPusmLD"
     },
     {
       "vault": "hold.sp-sop-92991.testnet",
-      "error": "NAV rejected (3k82t25sbsQYvhJCwfJT1wiba3Fza4QqyG2v3eTuUvfY): silent-partner.nav_rejected epoch=1703 nav=650735117 reason=per post: share return 196bps outside [-160, 89]bps (asset 29bps)"
+      "error": "NAV rejected (8wQkt58zVekmtqVzZLYNcCk6T8pcbWakXWfRQr6dhLtt): silent-partner.nav_rejected epoch=1703 nav=659075975 reason=per post: share return 326bps outside [-160, 177]bps (asset 117bps)"
     },
     {
       "vault": "half.sp-sop-92991.testnet",
-      "error": "NAV rejected (H6yS9k9SSEGk16Tig21qh3Hz4DawUF5FP1pCAiAQvEJc): silent-partner.nav_rejected epoch=1666 nav=657754541 reason=per post: share return 127bps outside [-160, 89]bps (asset 29bps)"
+      "epoch": 1666,
+      "nav": "660653760",
+      "tx": "Ek1Qr7Tw1tN5mcJJAX7fiVZZzYjLbZBakbvd65EMMzbm"
     },
     {
       "vault": "majors.sp-sop-92991.testnet",
-      "epoch": 1797,
-      "nav": "574798902",
-      "tx": "J5UsEAL7EzSfSz6vHVYpe7yP3v4Htd5GkKn9CahARhCN"
+      "epoch": 1798,
+      "nav": "577378934",
+      "tx": "D9syz526S35Ee2o2bmcNUTiopFWQSwMwhF4AZbamHbri"
     },
     {
       "vault": "c0.sp-sop-92991.testnet",
-      "error": "NAV rejected (8M7gM7gtvXzmytHDKJpStgjrwzXZMbXMDvWdYSY35kz6): silent-partner.nav_rejected epoch=1965 nav=89673990 reason=per post: share return 179bps outside [-160, 89]bps (asset 29bps)"
+      "error": "NAV rejected (5JfjrAPfRbKCjAYzEtfEw8YvKvtzD5ve398WLPnU7Apy): silent-partner.nav_rejected epoch=1965 nav=89964958 reason=per post: share return 212bps outside [-160, 177]bps (asset 117bps)"
     }
   ]
 }
