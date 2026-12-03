@@ -1,8 +1,8 @@
 {
-  "ranAt": "2026-12-03T06:37:18.744Z",
+  "ranAt": "2026-12-03T06:52:14.118Z",
   "marketData": true,
   "oracle": {
-    "tx": "9MDyoHwcXoTt19UaV7ppAhqcAMPBifezPJpvRmKgtjea"
+    "tx": "FctHvAjwTgdaRQD5CH6JGAn5L4G63T4H7Z4ixSj5kxfs"
   },
   "warnings": [
     {
@@ -20,8 +20,32 @@
     {
       "warning": "low balance: top up from the spare testnet accounts",
       "account": "sp-ai-92991.testnet",
+      "free_near": 2.83,
+      "days_left": 9.8
+    },
+    {
+      "warning": "low balance: top up from the spare testnet accounts",
+      "account": "sp-trend-8952.testnet",
+      "free_near": 2.81,
+      "days_left": 9.7
+    },
+    {
+      "warning": "low balance: top up from the spare testnet accounts",
+      "account": "sp-contra-8952.testnet",
       "free_near": 2.84,
       "days_left": 9.8
+    },
+    {
+      "warning": "low balance: top up from the spare testnet accounts",
+      "account": "sp-voltgt-8952.testnet",
+      "free_near": 2.88,
+      "days_left": 9.9
+    },
+    {
+      "warning": "low balance: top up from the spare testnet accounts",
+      "account": "sp-convict-8952.testnet",
+      "free_near": 2.89,
+      "days_left": 10
     }
   ],
   "topups": [],
@@ -29,91 +53,102 @@
   "results": [
     {
       "vault": "sp-momo-92991.testnet",
-      "epoch": 2294,
+      "epoch": 2295,
       "nav": "649178200",
-      "tx": "D4ouop3e5uZeAM9hk4bzPLbJj65x7Fjw3RyoAQS4idi7"
+      "tx": "5HhAm6tD6KbK5rjsizLWHr9pCERbyQ3iAbpvNWsikcHg"
     },
     {
       "vault": "sp-meanrev-92991.testnet",
-      "epoch": 2294,
+      "epoch": 2295,
       "nav": "685356552",
-      "tx": "5CPL1kQPuDHUDYmKYgofVNSZAKsihXfdrNp62JMPqmWR"
+      "tx": "H1cQqCVAxuSGH3EX8MsNGfmD5WJ5ppfkYMyasXKYNRXA"
     },
     {
       "vault": "sp-ai-92991.testnet",
-      "epoch": 2291,
-      "nav": "603977819",
-      "tx": "zrJZdW2uKrxD6inf6Q1UC7jbtWf9ypToNSdgyjCgWzF"
-    },
-    {
-      "vault": "sp-trend-8952.testnet",
-      "epoch": 2205,
-      "nav": "434836991",
-      "tx": "FBhsNsnahYhG2oDd4cuzy6KZRQYWsb5uErW8wsJpDiyA"
-    },
-    {
-      "vault": "sp-contra-8952.testnet",
-      "epoch": 2264,
-      "nav": "566173934",
-      "tx": "5rHeHoPQnEPJcMcG5fKSoyT9NV6iXUvvS6Z7fHzR9ASY"
-    },
-    {
-      "vault": "sp-voltgt-8952.testnet",
-      "epoch": 2258,
-      "nav": "597765240",
-      "tx": "DVYkBPLEYJXEQ8mM3RQuCTdkvF6rM47zBjT7aGxryNik"
-    },
-    {
-      "vault": "sp-convict-8952.testnet",
-      "epoch": 2210,
-      "nav": "299514259",
-      "tx": "tWZrTpZoS9uVzx8Arz1ZhaELdbzvNpwhWeanZmLUw2u",
+      "epoch": 2292,
+      "nav": "603172612",
+      "tx": "5DdtAPzyqqLdLhLF4S4aMyBEzAzekaXMVZaSU6YFMBH",
       "ai_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "ai_status": "ok",
       "ai_tokens": {
-        "prompt_tokens": 421,
-        "completion_tokens": 566
+        "prompt_tokens": 412,
+        "completion_tokens": 449
+      },
+      "ai_target_band": "0–20%",
+      "ai_rationale_hash": "36220fd20cf0694fa3fc4fe4bb0b3d7e6e2757d98288dd35aeb1f1cc8f3ec2e4",
+      "ai_receipt_error": "TEE signature does not cover this completion"
+    },
+    {
+      "vault": "sp-trend-8952.testnet",
+      "epoch": 2206,
+      "nav": "432684073",
+      "tx": "2ius6PUJ6WDV54VBfeAy8ocVW6WLLf3bZ16KG1YwnL9o",
+      "ai_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "ai_status": "ok",
+      "ai_tokens": {
+        "prompt_tokens": 438,
+        "completion_tokens": 526
       },
       "ai_target_band": "40–60%",
-      "ai_rationale_hash": "a477c2e2eada3ff5f0c0fccb863a3cc2bc3728558d24c5e80fc6985685327818",
-      "ai_receipt": {
-        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017:1b2dc7c5730ececd67c1b55e88cb622996d42c4f9c44ecd477ffdf201c3e195c:f9b403ac1ce944e21f37e9bce4e563581037bd9c30ec484dd0700e860b3c17ba",
-        "signature": "0x3f957a532cb7e4900556aacfe8fc8e576b95272ed5f622561bbd93ef8cd364154993263707dbb2850ab23ecf2cfa215eb5eb38ca73706994f7e0b8c49c717cf21b",
-        "signing_address": "0xfe0071895500a9755c18044948ab4f4e1a7f337e",
-        "signature_kind": "provider_tee",
-        "quote_sha256": "68e5cdbf64d2a2e480f6f31c8ee99ec86cb1d76a6c3cd0476f74ae4d099358b7",
-        "nonce": "eeece5a52995ecc66ad073732e93ed5778e49b8e03572bde21b06c0db628e630",
-        "bound": true,
-        "gpu_evidence": true
-      }
+      "ai_rationale_hash": "5f051e0fa26cf208afea9b71ec1f7fbe8c4dd8309b5824704e551925bc2f9208",
+      "ai_receipt_error": "TEE signature does not cover this completion"
+    },
+    {
+      "vault": "sp-contra-8952.testnet",
+      "epoch": 2265,
+      "nav": "562804181",
+      "tx": "G6QTtTNVxsD6ARA61AqrJ7Y6UtxjUhAi2dHJ1MJEm8C7"
+    },
+    {
+      "vault": "sp-voltgt-8952.testnet",
+      "epoch": 2259,
+      "nav": "595012333",
+      "tx": "2SoGgaDsngwN95NTFkfnY3kiuX2ZHShDB8vQcj1qFMt1"
+    },
+    {
+      "vault": "sp-convict-8952.testnet",
+      "epoch": 2211,
+      "nav": "297558531",
+      "tx": "F8mriJY3w1K7fbrzadJMNqqgTtiKbqg3d9rC4o6TUQ4w"
     },
     {
       "vault": "sp-manual-92991.testnet",
-      "epoch": 2224,
-      "nav": "621573870",
-      "tx": "eXtmUUK8A9zruZiSSTUqX9grWMd2aJANEnR7E3XRcjR"
+      "epoch": 2225,
+      "nav": "619715415",
+      "tx": "6Xcr4PLE3uQ5pzQJSE6dAgtrtFTSjKvXrNWq5fD1fK2r"
     },
     {
       "vault": "hold.sp-sop-92991.testnet",
-      "error": "{\"jsonrpc\": \"2.0\", \"error\": {\"code\": -429, \"message\": \"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}, \"id\": \"1\"}"
+      "epoch": 1677,
+      "nav": "599986475",
+      "tx": "Dbve3q6ypv5w9K5N5p5yqASNx11ADE2siV7WG5BNea8e"
     },
     {
       "vault": "half.sp-sop-92991.testnet",
-      "epoch": 1636,
-      "nav": "632703692",
-      "tx": "3sVDGvMbXE1eoSbMQnzwPGjpZdCmm8YJ4dqnbhWEN6hk"
+      "epoch": 1637,
+      "nav": "630459760",
+      "tx": "5kQ1mPKWSfxwYMmSexrGUXP4H1X9kkawKqUPpcTztZyC"
     },
     {
       "vault": "majors.sp-sop-92991.testnet",
-      "epoch": 1767,
+      "epoch": 1768,
       "nav": "557809447",
-      "tx": "Cdw77Q9epBBfCsPRo7oWdkKQBe18fLUS78wUGHN17vPL"
+      "tx": "7EvsBXoC8fBrBHyiC42DQvBwjS3rSHzDcVxveV8kBZJ7"
     },
     {
       "vault": "c0.sp-sop-92991.testnet",
-      "epoch": 1938,
-      "nav": "85452390",
-      "tx": "JB2ygWe5GxrscNb77yrNKDqt5jW9AGXuWtYsyoT55N8D"
+      "epoch": 1939,
+      "nav": "85315709",
+      "tx": "FKwsWPPowy2a2zisWCJg5bjFBbZxd9mmWCJQeoWUAGKP",
+      "ai_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "ai_status": "ok",
+      "ai_tokens": {
+        "prompt_tokens": 466,
+        "completion_tokens": 950
+      },
+      "ai_target_band": "20–40%",
+      "ai_rationale_hash": "6690068f06ba16188b9f8159f6603869d7ae71b506804010f2e7df14e3cd5130",
+      "ai_receipt_error": "TEE signature does not cover this completion"
     }
   ]
 }
