@@ -1,7 +1,7 @@
 {
   "state": {
     "sp-momo-92991.testnet": {
-      "price": 0.7929117569226587,
+      "price": 0.8100764863797907,
       "peak": 1,
       "ddLevel": 2,
       "silent": false,
@@ -19,7 +19,7 @@
       "claimsPaid": 0
     },
     "sp-ai-92991.testnet": {
-      "price": 0.8763419337851713,
+      "price": 0.8854559460167064,
       "peak": 1,
       "ddLevel": 2,
       "silent": false,
@@ -28,7 +28,7 @@
       "claimsPaid": 0
     },
     "sp-trend-8952.testnet": {
-      "price": 0.7211500923547427,
+      "price": 0.7510575947469783,
       "peak": 1,
       "ddLevel": 2,
       "silent": false,
@@ -37,16 +37,16 @@
       "claimsPaid": 0
     },
     "sp-contra-8952.testnet": {
-      "price": 0.974439007827276,
+      "price": 1.021599053225217,
       "peak": 1.048802249757816,
-      "ddLevel": 1,
+      "ddLevel": 0,
       "silent": false,
       "emergency": false,
       "pending": 0,
       "claimsPaid": 0
     },
     "sp-voltgt-8952.testnet": {
-      "price": 0.9053947544366285,
+      "price": 0.9106569487764599,
       "peak": 1.0034015725891603,
       "ddLevel": 1,
       "silent": false,
@@ -55,7 +55,7 @@
       "claimsPaid": 0
     },
     "sp-convict-8952.testnet": {
-      "price": 0.8743923995483354,
+      "price": 0.90593150414116,
       "peak": 1.0178035118132513,
       "ddLevel": 2,
       "silent": false,
@@ -64,7 +64,7 @@
       "claimsPaid": 0
     },
     "sp-manual-92991.testnet": {
-      "price": 0.9760718126249819,
+      "price": 0.9831396668032935,
       "peak": 1.009732148096798,
       "ddLevel": 0,
       "silent": false,
@@ -73,9 +73,9 @@
       "claimsPaid": 0
     },
     "c0.sp-sop-92991.testnet": {
-      "price": 0.88093321,
+      "price": 0.91200247,
       "peak": 1,
-      "ddLevel": 2,
+      "ddLevel": 1,
       "silent": false,
       "emergency": false,
       "pending": 0,
@@ -91,8 +91,8 @@
       "claimsPaid": 0
     },
     "half.sp-sop-92991.testnet": {
-      "price": 1.0130421849234508,
-      "peak": 1.0132996048915688,
+      "price": 1.0240834280785336,
+      "peak": 1.0240834280785336,
       "ddLevel": 0,
       "silent": false,
       "emergency": false,
@@ -100,7 +100,7 @@
       "claimsPaid": 0
     },
     "majors.sp-sop-92991.testnet": {
-      "price": 0.8876038230746662,
+      "price": 0.8961631957200821,
       "peak": 1.003033396047122,
       "ddLevel": 2,
       "silent": false,
@@ -110,6 +110,42 @@
     }
   },
   "events": [
+    {
+      "vault": "sp-momo-92991.testnet",
+      "kind": "move",
+      "text": "Momentum bot: share price +2.16% since the last post (0.8101).",
+      "at": "2026-12-03T14:40:59.470Z"
+    },
+    {
+      "vault": "sp-trend-8952.testnet",
+      "kind": "move",
+      "text": "Trend Rider: share price +4.15% since the last post (0.7511).",
+      "at": "2026-12-03T14:40:59.470Z"
+    },
+    {
+      "vault": "sp-contra-8952.testnet",
+      "kind": "move",
+      "text": "Contrarian: share price +4.84% since the last post (1.0216).",
+      "at": "2026-12-03T14:40:59.470Z"
+    },
+    {
+      "vault": "sp-convict-8952.testnet",
+      "kind": "move",
+      "text": "Conviction: share price +3.61% since the last post (0.9059).",
+      "at": "2026-12-03T14:40:59.470Z"
+    },
+    {
+      "vault": "half.sp-sop-92991.testnet",
+      "kind": "high",
+      "text": "Half & Half: new high, share price 1.0241.",
+      "at": "2026-12-03T14:40:59.470Z"
+    },
+    {
+      "vault": "c0.sp-sop-92991.testnet",
+      "kind": "move",
+      "text": "Calm Owl: share price +3.53% since the last post (0.9120).",
+      "at": "2026-12-03T14:40:59.470Z"
+    },
     {
       "vault": "sp-momo-92991.testnet",
       "kind": "move",
@@ -1273,42 +1309,6 @@
       "kind": "drawdown",
       "text": "Hold NEAR: drawdown crossed −5% from its high.",
       "at": "2026-11-19T15:41:36.788Z"
-    },
-    {
-      "vault": "majors.sp-sop-92991.testnet",
-      "kind": "drawdown",
-      "text": "Majors: drawdown crossed −5% from its high.",
-      "at": "2026-11-19T12:15:43.792Z"
-    },
-    {
-      "vault": "majors.sp-sop-92991.testnet",
-      "kind": "drawdown",
-      "text": "Majors: drawdown crossed −5% from its high.",
-      "at": "2026-11-19T10:11:02.676Z"
-    },
-    {
-      "vault": "sp-ai-92991.testnet",
-      "kind": "drawdown",
-      "text": "Allocator: drawdown crossed −10% from its high.",
-      "at": "2026-11-19T09:55:17.345Z"
-    },
-    {
-      "vault": "sp-convict-8952.testnet",
-      "kind": "drawdown",
-      "text": "Conviction: drawdown crossed −10% from its high.",
-      "at": "2026-11-19T09:25:08.953Z"
-    },
-    {
-      "vault": "half.sp-sop-92991.testnet",
-      "kind": "high",
-      "text": "Half & Half: new high, share price 1.0133.",
-      "at": "2026-11-19T09:10:05.867Z"
-    },
-    {
-      "vault": "hold.sp-sop-92991.testnet",
-      "kind": "high",
-      "text": "Hold NEAR: new high, share price 1.0262.",
-      "at": "2026-11-19T08:57:01.414Z"
     }
   ]
 }
