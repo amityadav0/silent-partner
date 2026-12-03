@@ -1,7 +1,7 @@
 {
   "state": {
     "sp-momo-92991.testnet": {
-      "price": 0.7837560100659968,
+      "price": 0.7763904152981392,
       "peak": 1,
       "ddLevel": 2,
       "silent": false,
@@ -10,7 +10,7 @@
       "claimsPaid": 0
     },
     "sp-meanrev-92991.testnet": {
-      "price": 0.8295182117609671,
+      "price": 0.8255120663855686,
       "peak": 1.0085308546861929,
       "ddLevel": 2,
       "silent": false,
@@ -19,7 +19,7 @@
       "claimsPaid": 0
     },
     "sp-ai-92991.testnet": {
-      "price": 0.867812303491589,
+      "price": 0.8618142698328417,
       "peak": 1,
       "ddLevel": 2,
       "silent": false,
@@ -28,7 +28,7 @@
       "claimsPaid": 0
     },
     "sp-trend-8952.testnet": {
-      "price": 0.7272367518060444,
+      "price": 0.721705436592171,
       "peak": 1,
       "ddLevel": 2,
       "silent": false,
@@ -37,16 +37,16 @@
       "claimsPaid": 0
     },
     "sp-contra-8952.testnet": {
-      "price": 0.9978380260739894,
+      "price": 0.9943930996526179,
       "peak": 1.048802249757816,
-      "ddLevel": 0,
+      "ddLevel": 1,
       "silent": false,
       "emergency": false,
       "pending": 0,
       "claimsPaid": 0
     },
     "sp-voltgt-8952.testnet": {
-      "price": 0.901977929032635,
+      "price": 0.9008675752877408,
       "peak": 1.0034015725891603,
       "ddLevel": 2,
       "silent": false,
@@ -55,7 +55,7 @@
       "claimsPaid": 0
     },
     "sp-convict-8952.testnet": {
-      "price": 0.8813330649242038,
+      "price": 0.8804766866087529,
       "peak": 1.0178035118132513,
       "ddLevel": 2,
       "silent": false,
@@ -64,7 +64,7 @@
       "claimsPaid": 0
     },
     "sp-manual-92991.testnet": {
-      "price": 0.9704991278130096,
+      "price": 0.9702408789319291,
       "peak": 1.009732148096798,
       "ddLevel": 0,
       "silent": false,
@@ -73,7 +73,7 @@
       "claimsPaid": 0
     },
     "c0.sp-sop-92991.testnet": {
-      "price": 0.88586304,
+      "price": 0.88600525,
       "peak": 1,
       "ddLevel": 2,
       "silent": false,
@@ -82,7 +82,7 @@
       "claimsPaid": 0
     },
     "hold.sp-sop-92991.testnet": {
-      "price": 0.9837157384568289,
+      "price": 0.984156509767573,
       "peak": 1.0397231338137665,
       "ddLevel": 1,
       "silent": false,
@@ -91,7 +91,7 @@
       "claimsPaid": 0
     },
     "half.sp-sop-92991.testnet": {
-      "price": 0.9986402086752144,
+      "price": 0.9992756282520755,
       "peak": 1.0282005990277328,
       "ddLevel": 0,
       "silent": false,
@@ -100,7 +100,7 @@
       "claimsPaid": 0
     },
     "majors.sp-sop-92991.testnet": {
-      "price": 0.878399044823501,
+      "price": 0.8798613770509569,
       "peak": 1.003033396047122,
       "ddLevel": 2,
       "silent": false,
@@ -110,6 +110,12 @@
     }
   },
   "events": [
+    {
+      "vault": "sp-contra-8952.testnet",
+      "kind": "drawdown",
+      "text": "Contrarian: drawdown crossed −5% from its high.",
+      "at": "2026-12-03T19:46:39.866Z"
+    },
     {
       "vault": "sp-voltgt-8952.testnet",
       "kind": "drawdown",
@@ -1303,12 +1309,6 @@
       "kind": "drawdown",
       "text": "Steady Hand: drawdown crossed −5% from its high.",
       "at": "2026-11-20T01:35:51.511Z"
-    },
-    {
-      "vault": "sp-contra-8952.testnet",
-      "kind": "drawdown",
-      "text": "Contrarian: drawdown crossed −10% from its high.",
-      "at": "2026-11-20T01:06:17.568Z"
     }
   ]
 }
