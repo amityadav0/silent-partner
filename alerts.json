@@ -10,7 +10,7 @@
       "claimsPaid": 0
     },
     "sp-meanrev-92991.testnet": {
-      "price": 0.7530770868980535,
+      "price": 0.7350808513856376,
       "peak": 1.0085308546861929,
       "ddLevel": 2,
       "silent": false,
@@ -19,7 +19,7 @@
       "claimsPaid": 0
     },
     "sp-ai-92991.testnet": {
-      "price": 0.8091719377194466,
+      "price": 0.8072397473603504,
       "peak": 1,
       "ddLevel": 2,
       "silent": false,
@@ -28,7 +28,7 @@
       "claimsPaid": 0
     },
     "sp-trend-8952.testnet": {
-      "price": 0.6540442380284831,
+      "price": 0.6527210484478909,
       "peak": 1,
       "ddLevel": 2,
       "silent": false,
@@ -37,7 +37,7 @@
       "claimsPaid": 0
     },
     "sp-contra-8952.testnet": {
-      "price": 0.8350957077449322,
+      "price": 0.8218776460234367,
       "peak": 1.048802249757816,
       "ddLevel": 2,
       "silent": false,
@@ -46,7 +46,7 @@
       "claimsPaid": 0
     },
     "sp-voltgt-8952.testnet": {
-      "price": 0.8587805263116381,
+      "price": 0.8564042067873244,
       "peak": 1.0034015725891603,
       "ddLevel": 2,
       "silent": false,
@@ -55,7 +55,7 @@
       "claimsPaid": 0
     },
     "sp-convict-8952.testnet": {
-      "price": 0.7994453752992726,
+      "price": 0.7879394670455011,
       "peak": 1.0178035118132513,
       "ddLevel": 2,
       "silent": false,
@@ -64,7 +64,7 @@
       "claimsPaid": 0
     },
     "sp-manual-92991.testnet": {
-      "price": 0.9082286967728852,
+      "price": 0.9055932039247292,
       "peak": 1.009732148096798,
       "ddLevel": 2,
       "silent": false,
@@ -73,7 +73,7 @@
       "claimsPaid": 0
     },
     "c0.sp-sop-92991.testnet": {
-      "price": 0.8416789,
+      "price": 0.84062845,
       "peak": 1,
       "ddLevel": 2,
       "silent": false,
@@ -82,7 +82,7 @@
       "claimsPaid": 0
     },
     "hold.sp-sop-92991.testnet": {
-      "price": 0.7587718141419186,
+      "price": 0.7510045996668369,
       "peak": 1.0461387846759262,
       "ddLevel": 2,
       "silent": false,
@@ -91,7 +91,7 @@
       "claimsPaid": 0
     },
     "half.sp-sop-92991.testnet": {
-      "price": 0.8757198778490162,
+      "price": 0.8721380124609712,
       "peak": 1.032080736793954,
       "ddLevel": 2,
       "silent": false,
@@ -110,6 +110,12 @@
     }
   },
   "events": [
+    {
+      "vault": "sp-meanrev-92991.testnet",
+      "kind": "move",
+      "text": "Mean-reversion bot: share price −2.39% since the last post (0.7351).",
+      "at": "2026-12-05T13:11:24.493Z"
+    },
     {
       "vault": "sp-meanrev-92991.testnet",
       "kind": "move",
@@ -1303,12 +1309,6 @@
       "kind": "drawdown",
       "text": "Hold NEAR: drawdown crossed −10% from its high.",
       "at": "2026-11-27T03:50:30.745Z"
-    },
-    {
-      "vault": "sp-ai-92991.testnet",
-      "kind": "drawdown",
-      "text": "Allocator: drawdown crossed −10% from its high.",
-      "at": "2026-11-27T03:03:59.504Z"
     }
   ]
 }
