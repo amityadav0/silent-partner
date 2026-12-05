@@ -1,44 +1,44 @@
 {
-  "ranAt": "2026-12-05T11:00:14.160Z",
+  "ranAt": "2026-12-05T11:12:58.831Z",
   "marketData": true,
   "oracle": {
-    "tx": "BdAUcxS6ZFdmhPmgqcPcDaWQVjuT4QWLac8KzgCie9gJ"
+    "tx": "EhgYfttssyToyFXwz64CvBcoTNXg2vdaQaH1JHbT7Cv2"
   },
   "warnings": [
     {
       "warning": "low balance: top up from the spare testnet accounts",
       "account": "sp-sop-92991.testnet",
-      "free_near": 2.17,
+      "free_near": 2.16,
       "days_left": 6.2
     },
     {
       "warning": "low balance: top up from the spare testnet accounts",
       "account": "sp-momo-92991.testnet",
-      "free_near": 2.24,
+      "free_near": 2.23,
       "days_left": 7.7
     },
     {
       "warning": "low balance: top up from the spare testnet accounts",
       "account": "sp-meanrev-92991.testnet",
-      "free_near": 2.13,
+      "free_near": 2.12,
       "days_left": 7.3
     },
     {
       "warning": "low balance: top up from the spare testnet accounts",
       "account": "sp-ai-92991.testnet",
-      "free_near": 2.26,
+      "free_near": 2.25,
       "days_left": 7.8
     },
     {
       "warning": "low balance: top up from the spare testnet accounts",
       "account": "sp-trend-8952.testnet",
       "free_near": 2.25,
-      "days_left": 7.8
+      "days_left": 7.7
     },
     {
       "warning": "low balance: top up from the spare testnet accounts",
       "account": "sp-contra-8952.testnet",
-      "free_near": 2.29,
+      "free_near": 2.28,
       "days_left": 7.9
     },
     {
@@ -57,7 +57,7 @@
       "warning": "low balance: top up from the spare testnet accounts",
       "account": "sp-manual-92991.testnet",
       "free_near": 2.36,
-      "days_left": 8.2
+      "days_left": 8.1
     }
   ],
   "topups": [],
@@ -65,61 +65,109 @@
   "results": [
     {
       "vault": "sp-momo-92991.testnet",
-      "error": "1click /v0/quote 500: Failed to receive response within timeout of 25000ms for exchange \"1Click-API:api-exchange\" and routing key \"quote\""
+      "epoch": 2470,
+      "nav": "576601559",
+      "tx": "HSp9moLYEs9L2fTD3FMbbECV1Hu2V2p9xgXEbmzJDdqH"
     },
     {
       "vault": "sp-meanrev-92991.testnet",
-      "error": "1click /v0/quote 500: Failed to receive response within timeout of 25000ms for exchange \"1Click-API:api-exchange\" and routing key \"quote\""
+      "epoch": 2491,
+      "nav": "644567819",
+      "tx": "8WGBDZx4gNyYSzotXqTcu9JJqDn4SiJRrKLK3gkH4zhk"
     },
     {
       "vault": "sp-ai-92991.testnet",
-      "error": "1click /v0/quote 500: Failed to receive response within timeout of 25000ms for exchange \"1Click-API:api-exchange\" and routing key \"quote\""
+      "epoch": 2467,
+      "nav": "570666261",
+      "tx": "74cUrQU57y7hBhJ8iw7oKWTkGn33AX8TgPZKLxfK9kGr",
+      "ai_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "ai_status": "ok",
+      "ai_tokens": {
+        "prompt_tokens": 414,
+        "completion_tokens": 776
+      },
+      "ai_target_band": "0–20%",
+      "ai_rationale_hash": "3fda7a741bbccac4d9172dcd391c121e89bbad0aedf57d50db923bfa5e5dd386",
+      "ai_receipt": {
+        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017:93c6ba5eb0de72fa326ea6aa1ad9343c64e1f5587b426499e088a689224ebe7b:aa50e1136c967bd15c115d4661b872131bf08fbc844048d4323e504edb0b53a4",
+        "signature": "0x518f5bb471340a9f71349da71b1931f1c10e4ad8ead13fc3491d565dbeacdd4b72103bfa1469859680e9018e8116d4f8c792f301c3e3e97dc5b8e2b5fe0d5e031b",
+        "signing_address": "0xfe0071895500a9755c18044948ab4f4e1a7f337e",
+        "signature_kind": "provider_tee",
+        "quote_sha256": "9ec2814396c85d89c83739556117ab4282b6f6c5f573977e72a57a7fab819519",
+        "nonce": "f7bccf9661b0c5252cf4cb1eced11bec346118e141f33faae8543675e35f37ce",
+        "bound": true,
+        "gpu_evidence": true
+      }
     },
     {
       "vault": "sp-trend-8952.testnet",
-      "error": "1click /v0/quote 500: Failed to receive response within timeout of 25000ms for exchange \"1Click-API:api-exchange\" and routing key \"quote\""
+      "epoch": 2377,
+      "nav": "397877570",
+      "tx": "ExR8DxvtTDckiMke8bkcZofPvkMHJVTiLenawztSiLdg",
+      "ai_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "ai_status": "ok",
+      "ai_tokens": {
+        "prompt_tokens": 440,
+        "completion_tokens": 365
+      },
+      "ai_target_band": "0–20%",
+      "ai_rationale_hash": "4b6728257e46248e230225419259bbf9b90df9960d037bb695308e6f5fb5ae2a",
+      "ai_receipt": {
+        "text": "deepseek-ai/DeepSeek-V4.1-Flash-1017:eda01a018287b55f304e4f3effea2a8c5a83423a04ca0c696ce53636d13912e1:00edc65287d95117fea7da315d66bdda0634b20771e734173bab590578106dd8",
+        "signature": "0x48202fa2100b69a77801bb79c000961e1c76db67959dcfd91cc7a63c389024650fa795a63c1d4719c04283638644878a663293e1850574059ce0a911afa4d39f1c",
+        "signing_address": "0xfe0071895500a9755c18044948ab4f4e1a7f337e",
+        "signature_kind": "provider_tee",
+        "quote_sha256": "9ec2814396c85d89c83739556117ab4282b6f6c5f573977e72a57a7fab819519",
+        "nonce": "f7bccf9661b0c5252cf4cb1eced11bec346118e141f33faae8543675e35f37ce",
+        "bound": true,
+        "gpu_evidence": true
+      }
     },
     {
       "vault": "sp-contra-8952.testnet",
-      "error": "1click /v0/quote 500: Failed to receive response within timeout of 25000ms for exchange \"1Click-API:api-exchange\" and routing key \"quote\""
+      "epoch": 2433,
+      "nav": "532827154",
+      "tx": "EAYLPs8jScr1259LWzuWyrpYqCTaSL3m2FNeuBckDYBz"
     },
     {
       "vault": "sp-voltgt-8952.testnet",
-      "error": "1click /v0/quote 500: Failed to receive response within timeout of 25000ms for exchange \"1Click-API:api-exchange\" and routing key \"quote\""
+      "epoch": 2433,
+      "nav": "583386916",
+      "tx": "9cB4xJ3tv2yy6BNYtcxPfDnkvwqaGJnjKGQXr58w1buR"
     },
     {
       "vault": "sp-convict-8952.testnet",
-      "error": "1click /v0/quote 500: Failed to receive response within timeout of 25000ms for exchange \"1Click-API:api-exchange\" and routing key \"quote\""
+      "epoch": 2381,
+      "nav": "284123650",
+      "tx": "6LQLN5CSGoT2id8yZCyiWo9P6ymVndTkzjv11k5gz28j"
     },
     {
       "vault": "sp-manual-92991.testnet",
-      "epoch": 2395,
-      "nav": "599583136",
-      "tx": "DsjYYYxh96hj6gBwwmp98AsQbYhDFaEqfUKEqbufP5h5"
+      "epoch": 2396,
+      "nav": "600387869",
+      "tx": "FmSCJdHkLHAewJRdqTezL7icjWUGgaHmhsGsWpfnKy3X"
     },
     {
       "vault": "hold.sp-sop-92991.testnet",
-      "epoch": 1831,
-      "nav": "526624062",
-      "tx": "5V2HzFD13o4XawHTfj3XDMX7GXJKExPwGTrKi1MECTaA"
+      "epoch": 1832,
+      "nav": "530706419",
+      "tx": "Dr9LCQ7MNJiCroVZJHQuAXSY8KatHnc2bi4kVN7jWMwQ"
     },
     {
       "vault": "half.sp-sop-92991.testnet",
-      "epoch": 1798,
-      "nav": "590807354",
-      "tx": "FemqYMJ48FQXEqcECi7jZxAq8xNQ2MAX8QfStR4hB7ie"
+      "epoch": 1799,
+      "nav": "592526478",
+      "tx": "gehtsVW4AxQuwqyGCczK57uXmCcJbStN4MrhiZb9RJa"
     },
     {
       "vault": "majors.sp-sop-92991.testnet",
-      "epoch": 1941,
+      "epoch": 1942,
       "nav": "547703896",
-      "tx": "HQ2D1PD2cXSS169tHLb9ZtVXTiTbQK478C7DasEg8ezD"
+      "tx": "DQhKDTKrBnMxbF6ZTqKwcYo2KhEu8wCtrXTwbEidV3bm"
     },
     {
       "vault": "c0.sp-sop-92991.testnet",
-      "epoch": 2103,
-      "nav": "85074877",
-      "tx": "6iP3azidqiGsiPt4PNd6cC62ubnRdnogWJfFEeV32zFt"
+      "error": "{\"jsonrpc\": \"2.0\", \"error\": {\"code\": -429, \"message\": \"Rate limits exceeded. For higher rate limits get a subscription at https://fastnear.com\"}, \"id\": \"1\"}"
     }
   ]
 }
